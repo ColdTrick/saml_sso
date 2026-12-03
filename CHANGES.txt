@@ -1,6 +1,10 @@
 Version history
 ===============
 
+7.0 (2026-12-03):
+
+- changed: updated minimal Elgg version to 7.0
+
 6.1.6 (2026-11-12):
 
 - several small chores/fixes
